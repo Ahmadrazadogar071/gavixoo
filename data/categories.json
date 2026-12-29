@@ -1,0 +1,15 @@
+{
+  "aiTools": ["AI Writing", "AI Image Generation", "AI Video", "AI Productivity", "AI Coding", "AI Education", "AI Research", "AI Marketing"],
+  "software": ["Windows Software", "Security Software", "Productivity", "Browsers", "Media Players", "Network Tools", "Developer Tools", "File Management"],
+  "guideTopics": [
+    { "slug": "windows", "name": "Windows 10 and Windows 11", "description": "Settings, updates and everyday Windows help." },
+    { "slug": "wifi-internet", "name": "WiFi and Internet", "description": "Get connected and stay connected." },
+    { "slug": "computer-hardware", "name": "Computer Hardware", "description": "Understand what is inside your PC." },
+    { "slug": "networking-basics", "name": "Networking Basics", "description": "IP addresses, DNS, DHCP and more." },
+    { "slug": "router-configuration", "name": "Router Configuration", "description": "Set up and secure your router." },
+    { "slug": "software-installation", "name": "Software Installation", "description": "Install and update programs safely." },
+    { "slug": "cctv-basics", "name": "CCTV Basics", "description": "Cameras, recorders and storage planning." },
+    { "slug": "computer-errors", "name": "Common Computer Errors", "description": "Make sense of error messages and crashes." }
+  ],
+  "blog": ["AI", "Windows", "Security", "Productivity"]
+}

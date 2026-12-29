@@ -1,0 +1,92 @@
+# Pages CMS (https://pagescms.org): a web editor that saves straight to your GitHub repository.
+media:
+  input: public/uploads
+  output: /uploads
+content:
+  - name: ai-tools
+    label: AI tools
+    type: collection
+    path: content/ai-tools
+    fields:
+      - { name: name, type: string, required: true }
+      - { name: category, type: select, required: true, options: { values: [AI Writing, AI Image Generation, AI Video, AI Productivity, AI Coding, AI Education, AI Research, AI Marketing] } }
+      - { name: website, type: string, required: true }
+      - { name: description, type: text, required: true }
+      - { name: pricing, type: select, options: { values: [Free, Freemium, Paid] } }
+      - { name: pricingNote, type: string }
+      - { name: pricingSource, type: string }
+      - { name: pricingChecked, type: date }
+      - { name: features, type: string, list: true }
+      - { name: useCases, type: string, list: true }
+      - { name: pros, type: string, list: true }
+      - { name: limitations, type: string, list: true }
+      - { name: alternatives, type: string, list: true }
+      - { name: featured, type: boolean }
+      - { name: draft, type: boolean }
+      - { name: body, label: Getting started tip, type: code }
+  - name: software
+    label: Software
+    type: collection
+    path: content/software
+    fields:
+      - { name: name, type: string, required: true }
+      - { name: category, type: select, required: true, options: { values: [Windows Software, Security Software, Productivity, Browsers, Media Players, Network Tools, Developer Tools, File Management] } }
+      - { name: download, label: Official download URL, type: string, required: true }
+      - { name: licence, type: string, required: true }
+      - { name: os, type: string, list: true }
+      - { name: description, type: text, required: true }
+      - { name: features, type: string, list: true }
+      - { name: install, type: string, list: true }
+      - { name: safety, type: string, list: true }
+      - { name: alternatives, type: string, list: true }
+      - { name: featured, type: boolean }
+      - { name: draft, type: boolean }
+  - name: guides
+    label: Guides and troubleshooting
+    type: collection
+    path: content/guides
+    fields:
+      - { name: title, type: string, required: true }
+      - { name: type, type: select, required: true, options: { values: [guide, tutorial, troubleshooting] } }
+      - { name: topic, type: select, required: true, options: { values: [windows, wifi-internet, computer-hardware, networking-basics, router-configuration, software-installation, cctv-basics, computer-errors] } }
+      - { name: level, type: select, required: true, options: { values: [Beginner, Advanced] } }
+      - { name: date, type: date, required: true }
+      - { name: updated, type: date }
+      - { name: author, type: string, required: true }
+      - { name: image, type: string, required: true }
+      - { name: imageAlt, type: string, required: true }
+      - { name: excerpt, type: text, required: true }
+      - { name: featured, type: boolean }
+      - { name: demo, type: boolean }
+      - { name: draft, type: boolean }
+      - { name: related, type: string, list: true }
+      - { name: faq, type: object, list: true, fields: [ { name: q, type: string }, { name: a, type: text } ] }
+      - { name: body, type: code }
+  - name: blog
+    label: Blog
+    type: collection
+    path: content/blog
+    fields:
+      - { name: title, type: string, required: true }
+      - { name: category, type: select, required: true, options: { values: [AI, Windows, Security, Productivity] } }
+      - { name: date, type: date, required: true }
+      - { name: updated, type: date }
+      - { name: author, type: string, required: true }
+      - { name: image, type: string, required: true }
+      - { name: imageAlt, type: string, required: true }
+      - { name: excerpt, type: text, required: true }
+      - { name: demo, type: boolean }
+      - { name: draft, type: boolean }
+      - { name: related, type: string, list: true }
+      - { name: faq, type: object, list: true, fields: [ { name: q, type: string }, { name: a, type: text } ] }
+      - { name: body, type: code }
+  - name: categories
+    label: Categories
+    type: file
+    path: data/categories.json
+    format: code
+  - name: settings
+    label: Site settings
+    type: file
+    path: data/settings.json
+    format: code
